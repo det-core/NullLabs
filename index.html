@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Null Labs · modern sites for small business</title>
+  <!-- Font & minimal icons (SVG sprites) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header / navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        <span>Null Labs</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#demos">Demos</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#demos">Demos</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content animate fade-up">
+          <div class="badge">fast · affordable · modern</div>
+          <h1 class="hero-title">We Build Modern Websites That Help Businesses Get Customers Online</h1>
+          <p class="hero-subtext">Null Labs helps small businesses go digital fast — without the agency price tag. Responsive, SEO‑ready, and live in days.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Get Started →</a>
+            <a href="#demos" class="btn btn-outline">View Demo Sites</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ 48h turnaround</span>
+            <span>✓ No monthly fees</span>
+            <span>✓ ₦50k starter</span>
+          </div>
+        </div>
+        <div class="hero-visual animate fade-in-scale">
+          <div class="code-window">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <div class="code-lines">
+              <span class="line-tag">&lt;NullLabs /&gt;</span>
+              <span class="line-func">build<span class="hl">(</span><span class="str">"fast"</span><span class="hl">)</span></span>
+              <span class="line-comment">// modern · responsive</span>
+              <span class="line-cursor">_</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / PACKAGES -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header animate fade-up">
+          <span class="section-tag">transparent pricing</span>
+          <h2>Pick the perfect fit for your business</h2>
+          <p>One‑time payment. No hidden costs. Your site, your domain.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- STARTER -->
+          <div class="pricing-card animate fade-up delay-1">
+            <div class="card-badge">most popular</div>
+            <h3>Starter Website</h3>
+            <div class="price">₦50,000</div>
+            <p class="price-desc">for solopreneurs & personal brands</p>
+            <ul class="feature-list">
+              <li>✓ 1–3 page responsive site</li>
+              <li>✓ Mobile‑first design</li>
+              <li>✓ Contact form + WhatsApp</li>
+              <li>✓ Basic SEO setup</li>
+              <li>✓ 2 rounds of revisions</li>
+              <li>✓ Delivery in 3–5 days</li>
+            </ul>
+            <a href="#contact" class="btn btn-card">Choose Starter →</a>
+          </div>
+          <!-- BUSINESS -->
+          <div class="pricing-card popular animate fade-up delay-2">
+            <div class="card-badge">flexible</div>
+            <h3>Business Website</h3>
+            <div class="price">₦100k – ₦250k</div>
+            <p class="price-desc">tailored to your brand & services</p>
+            <ul class="feature-list">
+              <li>✓ 4–7 custom pages</li>
+              <li>✓ Advanced animations</li>
+              <li>✓ Blog / news integration</li>
+              <li>✓ On‑page SEO & speed</li>
+              <li>✓ Google Maps + review embed</li>
+              <li>✓ Premium support (30 days)</li>
+            </ul>
+            <a href="#contact" class="btn btn-card">Get business site →</a>
+          </div>
+          <!-- PREMIUM / ONLINE STORE -->
+          <div class="pricing-card animate fade-up delay-3">
+            <div class="card-badge">sell online</div>
+            <h3>Premium / Online Store</h3>
+            <div class="price">₦300k+</div>
+            <p class="price-desc">e‑commerce & advanced functionality</p>
+            <ul class="feature-list">
+              <li>✓ Full online store (up to 50 products)</li>
+              <li>✓ Payment gateway (Paystack/Flutterwave)</li>
+              <li>✓ Inventory & order management</li>
+              <li>✓ Custom checkout & cart</li>
+              <li>✓ Speed optimization + caching</li>
+              <li>✓ 3 months priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-card">Discuss e‑commerce →</a>
+          </div>
+        </div>
+        <p class="pricing-footnote">All packages include free SSL, hosting guidance, and a custom domain setup.</p>
+      </div>
+    </section>
+
+    <!-- DEMO PROJECTS SECTION -->
+    <section class="demos section" id="demos">
+      <div class="container">
+        <div class="section-header animate fade-up">
+          <span class="section-tag">real examples</span>
+          <h2>See what we've built</h2>
+          <p>Modern, fast demo sites — exactly the quality you'll get.</p>
+        </div>
+
+        <div class="demo-grid">
+          <!-- demo 1 -->
+          <div class="demo-card animate fade-up delay-1">
+            <div class="demo-img restaurant-demo">
+              <div class="demo-overlay">
+                <span class="demo-badge">restaurant</span>
+              </div>
+            </div>
+            <div class="demo-info">
+              <h3>Spice & Stone</h3>
+              <p>Modern restaurant with menu, reservations & delivery buttons.</p>
+              <a href="#" class="demo-link" data-demo="restaurant">View Demo <span>↗</span></a>
+            </div>
+          </div>
+          <!-- demo 2 -->
+          <div class="demo-card animate fade-up delay-2">
+            <div class="demo-img barber-demo">
+              <div class="demo-overlay">
+                <span class="demo-badge">barber shop</span>
+              </div>
+            </div>
+            <div class="demo-info">
+              <h3>Blade & Grace</h3>
+              <p>Barber shop with online booking, services & gallery.</p>
+              <a href="#" class="demo-link" data-demo="barber">View Demo <span>↗</span></a>
+            </div>
+          </div>
+          <!-- demo 3 -->
+          <div class="demo-card animate fade-up delay-3">
+            <div class="demo-img clothing-demo">
+              <div class="demo-overlay">
+                <span class="demo-badge">clothing store</span>
+              </div>
+            </div>
+            <div class="demo-info">
+              <h3>Aṣọ Studio</h3>
+              <p>Clothing brand with lookbook, size guide & WhatsApp shopping.</p>
+              <a href="#" class="demo-link" data-demo="clothing">View Demo <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="container about-container">
+        <div class="about-content animate fade-up">
+          <span class="section-tag">null labs · est 2024</span>
+          <h2>Small studio, big impact</h2>
+          <p class="about-lead">We are a tight‑knit digital studio focused on one thing: getting small businesses a professional online presence — without the usual agency fluff.</p>
+          <p>Null Labs started because we saw too many local shops, barbers, and restaurants struggle with expensive web dev quotes or outdated templates. We strip away the unnecessary and deliver fast, functional, and beautiful websites at a fair one‑time price.</p>
+          <div class="about-stats">
+            <div><strong>40+</strong> sites launched</div>
+            <div><strong>3–7 days</strong> avg delivery</div>
+            <div><strong>100%</strong> mobile ready</div>
+          </div>
+        </div>
+        <div class="about-visual animate fade-in-scale">
+          <div class="glow-card">
+            <div class="terminal-line">> null.build —business restaurant</div>
+            <div class="terminal-line success">✓ deploying to edge ... </div>
+            <div class="terminal-line">✓ lighthouse: 98 performance</div>
+            <div class="terminal-line prompt">~ ready in 48h</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header animate fade-up">
+          <span class="section-tag">let's work</span>
+          <h2>Ready to get your business online?</h2>
+          <p>Tell us about your project, or just say hello on WhatsApp.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card whatsapp-card animate fade-up delay-1">
+            <div class="whatsapp-icon">💬</div>
+            <h3>Prefer WhatsApp?</h3>
+            <p>Reach us instantly — questions, quotes, or to get started today.</p>
+            <a href="https://wa.me/2347030626048?text=Hello%20Null%20Labs!%20I'm%20interested%20in%20a%20website." 
+               target="_blank" rel="noopener noreferrer" 
+               class="btn btn-wa" id="whatsappBtn">
+              <span>Message on WhatsApp</span>
+              <span class="wa-arrow">→</span>
+            </a>
+            <p class="wa-note">typically reply in minutes</p>
+          </div>
+
+          <div class="contact-form-wrapper animate fade-up delay-2">
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Mbaneme Wealth" required>
+              </div>
+              <div class="form-group">
+                <label for="business">Business / project</label>
+                <input type="text" id="business" name="business" placeholder="e.g. Lagos restaurant, fashion store">
+              </div>
+              <div class="form-group">
+                <label for="message">Message (what do you need?)</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your business and goals..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send message</span>
+                <span class="arrow-icon">→</span>
+              </button>
+              <div id="formFeedback" class="form-feedback"></div>
+            </form>
+            <p class="form-privacy">We'll reply via email or WhatsApp within 2 hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-logo">
+        <span class="logo-icon">◈</span> Null Labs
+      </div>
+      <div class="footer-links">
+        <a href="#services">Packages</a>
+        <a href="#demos">Demos</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">
+        © 2026 Null Labs — fast, modern, affordable.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
